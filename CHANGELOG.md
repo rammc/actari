@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+- Ruff checks a fixed set of rules, so a new Ruff version no longer turns CI red.
+
+### Documentation
+- The README covers the background update check and `actari --version`, and uses the labels shown in the app.
+
 ## [1.0.0] — 2026-05-21
 
 First stable release.
